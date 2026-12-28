@@ -18,5 +18,5 @@ Agora que você sabe um pouco mais sobre nós, dê uma conferida nas vagas que t
 
 #### Vagas
 
-* [Desenvolvedor Back-end](https://github.com/ecostage/vagas/blob/master/backend-pleno.md)
+* [Desenvolvedor Back-end](https://github.com/ecostage/vagas/blob/master/back-end.md)
 * [Desenvolvedor Front-end](https://github.com/ecostage/vagas/blob/master/front-end.md)
